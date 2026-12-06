@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useState, useEffect } from 'react';
 import ExpenseList from './components/ExpenseList.jsx';
 import ExpenseForm from './components/ExpenseForm.jsx';
@@ -73,6 +74,12 @@ function App() {
       </div>
 
       <ExpenseList expenses={visibleExpenses} onDelete={handleDeleteExpense} />
+=======
+function App() {
+  return (
+    <div className="App">
+      <h1>Pocket Expense Tracker</h1>.
+>>>>>>> 045edd61b0d40b83f762f9c97391f0ecf805fa97
     </div>
   );
 }
